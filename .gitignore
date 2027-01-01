@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Allowlist
+!.gitignore
+!init.el
+!custom.el
